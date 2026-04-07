@@ -3,13 +3,13 @@ import { useNavigate } from 'react-router-dom'
 import './CreateProfileFlow.css'
 
 const GENDERS = [
-  'Woman',
-  'Man',
-  'Non-binary',
+  'Woman, yess ',
+  'Man heck yeah',
+  'Non-binary , yipee',
   'Genderqueer',
   'Transgender',
   'Gender-fluid',
-  'Prefer not to say',
+  'Prefer not to say, thats okay too',
   'Other',
 ]
 
